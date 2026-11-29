@@ -44618,5 +44618,33 @@
     "rrpEUR": null,
     "buyUrl": null,
     "postedAt": "2026-11-28T18:59:31.485Z"
+  },
+  {
+    "id": "3b48960d-5dec-49db-b9f0-bea9e5042c7b",
+    "type": "deal",
+    "title": "LEGO Star Wars Razor Crest drops to 40% off again — under £85 on Amazon",
+    "body": "The LEGO Razor Crest is heavily discounted again",
+    "url": "https://www.brickfanatics.com/lego-star-wars-razor-crest-drops-to-40-off-again-under-85-on-amazon",
+    "source": "Brick Fanatics",
+    "set": null,
+    "shop": "Amazon",
+    "priceEUR": null,
+    "rrpEUR": null,
+    "buyUrl": "https://www.amazon.de/s?k=LEGO+Star+Wars+Razor+Crest",
+    "postedAt": "2026-11-29T00:16:25.876Z"
+  },
+  {
+    "id": "5ba3a27c-3b81-46ec-88bb-75e919bacf5b",
+    "type": "news",
+    "title": "What's hot this week",
+    "body": "These are the sets that have been viewed the most this week: TW LW Set Views 1 75314 The Bad Batch Attack Shuttle 4656 2 1 &darr; 40918 Winter Snow Globe 4045 3 2 &darr; 40914 Retro Jukebox 3638 4 5 &uarr; 75192 Millennium Falcon 3198 5 21375 Godzilla 1942 6 3 &darr; 5010880 Retro Space M-Tron 1855 …",
+    "url": "https://brickset.com/article/136667",
+    "source": "Brickset",
+    "set": null,
+    "shop": null,
+    "priceEUR": null,
+    "rrpEUR": null,
+    "buyUrl": null,
+    "postedAt": "2026-11-29T00:16:25.876Z"
   }
 ]
