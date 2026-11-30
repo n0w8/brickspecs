@@ -1,22 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T13:52:59.423Z",
+  "fetchedAt": "2026-11-30T16:23:41.139Z",
   "totalFigs": 17374,
-  "newFigsLastRun": [
-    {
-      "id": "fig-018303",
-      "name": "Baby, Racer, Black Body, Red Helmet"
-    },
-    {
-      "id": "fig-018304",
-      "name": "Pirate, Blue Jacket, Light Gray Legs, Black Tricorne, 3626a Head"
-    },
-    {
-      "id": "fig-018305",
-      "name": "Pirate, Red Stripes, Blue Legs, Blue Bandana, 3626a Head"
-    },
-    {
-      "id": "fig-018306",
-      "name": "Pirate, Red Stripes, White Legs, Blue Bandana, 3626a Head"
-    }
-  ]
+  "newFigsLastRun": []
 }

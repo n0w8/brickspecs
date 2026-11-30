@@ -1,27 +1,17 @@
 {
-  "fetchedAt": "2026-11-29T13:52:58.639Z",
-  "totalSets": 28705,
+  "fetchedAt": "2026-11-30T16:23:40.200Z",
+  "totalSets": 28706,
   "totalThemes": 496,
   "newSetsLastRun": [
     {
-      "id": "114817-1",
-      "name": "Minifigure Bookends",
+      "id": "51311-1",
+      "name": "Minifigures 100-Piece Blind Puzzle Set",
       "year": 2026
     },
     {
-      "id": "4002026-1",
-      "name": "Joy of Creation",
-      "year": 2026
-    },
-    {
-      "id": "5010880-1",
-      "name": "Retro Space M-Tron",
-      "year": 2026
-    },
-    {
-      "id": "5011153-1",
-      "name": "Nike x LEGO Collection Varsity Elite Backpack",
-      "year": 2026
+      "id": "LLCA12-1",
+      "name": "3D Witch",
+      "year": 2004
     }
   ]
 }
