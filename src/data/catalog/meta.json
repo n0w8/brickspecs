@@ -1,17 +1,222 @@
 {
-  "fetchedAt": "2026-11-30T16:23:40.200Z",
-  "totalSets": 28706,
-  "totalThemes": 496,
+  "fetchedAt": "2026-12-01T23:19:31.596Z",
+  "totalSets": 28749,
+  "totalThemes": 498,
   "newSetsLastRun": [
     {
-      "id": "51311-1",
-      "name": "Minifigures 100-Piece Blind Puzzle Set",
+      "id": "30758-1",
+      "name": "Toad's Pizza Kitchen Mini-Build",
+      "year": 2027
+    },
+    {
+      "id": "34101-1",
+      "name": "Melodii - Music Unicorn",
+      "year": 2027
+    },
+    {
+      "id": "34102-1",
+      "name": "Sunnii – Flower Bunny",
+      "year": 2027
+    },
+    {
+      "id": "34103-1",
+      "name": "Charlii – Trendy Cat",
+      "year": 2027
+    },
+    {
+      "id": "34104-1",
+      "name": "Swiftii - Adventure Puppy",
+      "year": 2027
+    },
+    {
+      "id": "34105-1",
+      "name": "Yummii - Picnic Panda",
+      "year": 2027
+    },
+    {
+      "id": "34106-1",
+      "name": "Spriinkles - Birthday Party Elephant",
+      "year": 2027
+    },
+    {
+      "id": "42245-1",
+      "name": "Blue Helicopter",
+      "year": 2027
+    },
+    {
+      "id": "42249-1",
+      "name": "Monster Jam Grave Digger Wheelie",
+      "year": 2027
+    },
+    {
+      "id": "42250-1",
+      "name": "BMW M 1000 RR Motorcycle",
+      "year": 2027
+    },
+    {
+      "id": "60526-1",
+      "name": "F1 Alpine & Cadillac Race Cars",
+      "year": 2027
+    },
+    {
+      "id": "60527-1",
+      "name": "F1 Pit Wall & Williams & Aston Martin F1 Race Cars",
+      "year": 2027
+    },
+    {
+      "id": "60528-1",
+      "name": "F1 Truck with RB22, VCARB & Haas F1 Race Cars",
+      "year": 2027
+    },
+    {
+      "id": "60530-1",
+      "name": "F1 Driver with Mercedes-AMG Race Car",
+      "year": 2027
+    },
+    {
+      "id": "67001-1",
+      "name": "Spider-Man vs. Demogoblin",
+      "year": 2027
+    },
+    {
+      "id": "67002-1",
+      "name": "Scarlet Spider Mech vs. Lasher",
+      "year": 2027
+    },
+    {
+      "id": "67004-1",
+      "name": "Epic Battle: Spider-Man vs Green Goblin",
+      "year": 2027
+    },
+    {
+      "id": "67022-1",
+      "name": "Spider-Man 3 Logo",
+      "year": 2027
+    },
+    {
+      "id": "71055-0",
+      "name": "F1 Collectible Race Cars Series 2 - Random Box",
+      "year": 2027
+    },
+    {
+      "id": "71055-14",
+      "name": "F1 Collectible Race Cars Series 2 - Sealed Box",
+      "year": 2027
+    },
+    {
+      "id": "71887-1",
+      "name": "Oni Demon Mech",
+      "year": 2027
+    },
+    {
+      "id": "16444-1",
+      "name": "Playing Cards in Tin",
       "year": 2026
     },
     {
-      "id": "LLCA12-1",
-      "name": "3D Witch",
-      "year": 2004
+      "id": "16445-1",
+      "name": "250pc Jigsaw in Tin",
+      "year": 2026
+    },
+    {
+      "id": "16571-1",
+      "name": "Minifigure Match Up",
+      "year": 2026
+    },
+    {
+      "id": "16582-1",
+      "name": "Metal Water Bottle",
+      "year": 2026
+    },
+    {
+      "id": "16584-1",
+      "name": "Drinkware Decals",
+      "year": 2026
+    },
+    {
+      "id": "16585-1",
+      "name": "Heat Change Mug",
+      "year": 2026
+    },
+    {
+      "id": "16586-1",
+      "name": "Bottle Buddy",
+      "year": 2026
+    },
+    {
+      "id": "16587-1",
+      "name": "Minifigure Head Mug",
+      "year": 2026
+    },
+    {
+      "id": "16593-1",
+      "name": "Brick Mug",
+      "year": 2026
+    },
+    {
+      "id": "16653-1",
+      "name": "Flower Clip Light",
+      "year": 2026
+    },
+    {
+      "id": "16760-1",
+      "name": "Set of 8 Coasters",
+      "year": 2026
+    },
+    {
+      "id": "16761-1",
+      "name": "Fridge Magnets",
+      "year": 2026
+    },
+    {
+      "id": "16763-1",
+      "name": "Brick 2 x 2 Water Bottle",
+      "year": 2026
+    },
+    {
+      "id": "16775-1",
+      "name": "Chest Money Box",
+      "year": 2026
+    },
+    {
+      "id": "16776-1",
+      "name": "Posable Minifigure Light",
+      "year": 2026
+    },
+    {
+      "id": "16819-1",
+      "name": "Eat. Sleep. Build. Repeat. Mug",
+      "year": 2026
+    },
+    {
+      "id": "53880-1",
+      "name": "Easter Coloring Creativity Set",
+      "year": 2026
+    },
+    {
+      "id": "53886-1",
+      "name": "AirTag Holder 2 x 2 Square (All Colors)",
+      "year": 2026
+    },
+    {
+      "id": "54024-1",
+      "name": "Marker (All Colors)",
+      "year": 2026
+    },
+    {
+      "id": "PP16437LEGMVN-1",
+      "name": "Blue Astronaut Minifigure Light",
+      "year": 2026
+    },
+    {
+      "id": "PP16438LEGMVN-1",
+      "name": "Minifigure Light",
+      "year": 2026
+    },
+    {
+      "id": "REINDEER-1",
+      "name": "Festive Reindeer",
+      "year": 2026
     }
   ]
 }
