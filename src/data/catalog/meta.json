@@ -1,221 +1,546 @@
 {
-  "fetchedAt": "2026-12-01T23:19:31.596Z",
-  "totalSets": 28749,
-  "totalThemes": 498,
+  "fetchedAt": "2026-12-03T04:27:22.605Z",
+  "totalSets": 28857,
+  "totalThemes": 499,
   "newSetsLastRun": [
     {
-      "id": "30758-1",
-      "name": "Toad's Pizza Kitchen Mini-Build",
+      "id": "11046-1",
+      "name": "Creative Flower Garden with Animals",
       "year": 2027
     },
     {
-      "id": "34101-1",
-      "name": "Melodii - Music Unicorn",
+      "id": "11088-1",
+      "name": "Princess Belle in the Enchanted Castle",
       "year": 2027
     },
     {
-      "id": "34102-1",
-      "name": "Sunnii – Flower Bunny",
+      "id": "11091-1",
+      "name": "Baby Farm Animal Nursery",
       "year": 2027
     },
     {
-      "id": "34103-1",
-      "name": "Charlii – Trendy Cat",
+      "id": "11092-1",
+      "name": "Fire Station and Fire Truck with Ladder",
       "year": 2027
     },
     {
-      "id": "34104-1",
-      "name": "Swiftii - Adventure Puppy",
+      "id": "11093-1",
+      "name": "F1 & LEGO Racing F1 ACADEMY Race Cars",
       "year": 2027
     },
     {
-      "id": "34105-1",
-      "name": "Yummii - Picnic Panda",
+      "id": "11094-1",
+      "name": "Farm Animals at the Barn with Tractor",
       "year": 2027
     },
     {
-      "id": "34106-1",
-      "name": "Spriinkles - Birthday Party Elephant",
+      "id": "11096-1",
+      "name": "3 in 1 Wild Animals with Babies",
       "year": 2027
     },
     {
-      "id": "42245-1",
-      "name": "Blue Helicopter",
+      "id": "11098-1",
+      "name": "Hopsy Stacking & Counting Tower",
       "year": 2027
     },
     {
-      "id": "42249-1",
-      "name": "Monster Jam Grave Digger Wheelie",
+      "id": "11100-1",
+      "name": "Bath Time Fun: Animals in Floating Rings",
       "year": 2027
     },
     {
-      "id": "42250-1",
-      "name": "BMW M 1000 RR Motorcycle",
+      "id": "11102-1",
+      "name": "Airport: First Time Flying on an Airplane",
       "year": 2027
     },
     {
-      "id": "60526-1",
-      "name": "F1 Alpine & Cadillac Race Cars",
+      "id": "11222-1",
+      "name": "Spidey Monster Truck vs. Green Goblin",
       "year": 2027
     },
     {
-      "id": "60527-1",
-      "name": "F1 Pit Wall & Williams & Aston Martin F1 Race Cars",
+      "id": "11223-1",
+      "name": "Spidey Helicopter, Hulk & Electro's Car",
       "year": 2027
     },
     {
-      "id": "60528-1",
-      "name": "F1 Truck with RB22, VCARB & Haas F1 Race Cars",
+      "id": "11229-1",
+      "name": "Creative Flowers",
       "year": 2027
     },
     {
-      "id": "60530-1",
-      "name": "F1 Driver with Mercedes-AMG Race Car",
+      "id": "11392-1",
+      "name": "Dune: Shai-Hulud - Sandworm of Arrakis",
       "year": 2027
     },
     {
-      "id": "67001-1",
-      "name": "Spider-Man vs. Demogoblin",
+      "id": "11518-1",
+      "name": "Lovely Plants",
       "year": 2027
     },
     {
-      "id": "67002-1",
-      "name": "Scarlet Spider Mech vs. Lasher",
+      "id": "21599-1",
+      "name": "The Forest Attack",
       "year": 2027
     },
     {
-      "id": "67004-1",
-      "name": "Epic Battle: Spider-Man vs Green Goblin",
+      "id": "21600-1",
+      "name": "The Jungle Fort Skeleton Attack",
       "year": 2027
     },
     {
-      "id": "67022-1",
-      "name": "Spider-Man 3 Logo",
+      "id": "21601-1",
+      "name": "The Baby Wolf House",
       "year": 2027
     },
     {
-      "id": "71055-0",
-      "name": "F1 Collectible Race Cars Series 2 - Random Box",
+      "id": "21602-1",
+      "name": "The Blaze Battle Arena",
       "year": 2027
     },
     {
-      "id": "71055-14",
-      "name": "F1 Collectible Race Cars Series 2 - Sealed Box",
+      "id": "21603-1",
+      "name": "The Mineshaft Cave Expedition",
       "year": 2027
     },
     {
-      "id": "71887-1",
-      "name": "Oni Demon Mech",
+      "id": "21604-1",
+      "name": "The Pig",
       "year": 2027
     },
     {
-      "id": "16444-1",
-      "name": "Playing Cards in Tin",
-      "year": 2026
+      "id": "21605-1",
+      "name": "The Nether Fortress",
+      "year": 2027
     },
     {
-      "id": "16445-1",
-      "name": "250pc Jigsaw in Tin",
-      "year": 2026
+      "id": "21606-1",
+      "name": "The Castle Joust",
+      "year": 2027
     },
     {
-      "id": "16571-1",
-      "name": "Minifigure Match Up",
-      "year": 2026
+      "id": "30737-1",
+      "name": "My Cute Yellow Duck",
+      "year": 2027
     },
     {
-      "id": "16582-1",
-      "name": "Metal Water Bottle",
-      "year": 2026
+      "id": "30739-1",
+      "name": "Cute Orange Fox",
+      "year": 2027
     },
     {
-      "id": "16584-1",
-      "name": "Drinkware Decals",
-      "year": 2026
+      "id": "30740-1",
+      "name": "Birthday Party Crab",
+      "year": 2027
     },
     {
-      "id": "16585-1",
-      "name": "Heat Change Mug",
-      "year": 2026
+      "id": "30741-1",
+      "name": "Chicken in Egg Race Car",
+      "year": 2027
     },
     {
-      "id": "16586-1",
-      "name": "Bottle Buddy",
-      "year": 2026
+      "id": "30742-1",
+      "name": "Heart with Flower",
+      "year": 2027
     },
     {
-      "id": "16587-1",
-      "name": "Minifigure Head Mug",
-      "year": 2026
+      "id": "30744-1",
+      "name": "Firefighting ATV",
+      "year": 2027
     },
     {
-      "id": "16593-1",
-      "name": "Brick Mug",
-      "year": 2026
+      "id": "30745-1",
+      "name": "Anna's Sandwich Stand Visit",
+      "year": 2027
     },
     {
-      "id": "16653-1",
-      "name": "Flower Clip Light",
-      "year": 2026
+      "id": "30747-1",
+      "name": "Liann's Car & Puppy",
+      "year": 2027
     },
     {
-      "id": "16760-1",
-      "name": "Set of 8 Coasters",
-      "year": 2026
+      "id": "30748-1",
+      "name": "Ras' Tiger Speedor",
+      "year": 2027
     },
     {
-      "id": "16761-1",
-      "name": "Fridge Magnets",
-      "year": 2026
+      "id": "30749-1",
+      "name": "Boba Fett's Starship",
+      "year": 2027
     },
     {
-      "id": "16763-1",
-      "name": "Brick 2 x 2 Water Bottle",
-      "year": 2026
+      "id": "30751-1",
+      "name": "Neville's Herbology Lesson",
+      "year": 2027
     },
     {
-      "id": "16775-1",
-      "name": "Chest Money Box",
-      "year": 2026
+      "id": "30752-1",
+      "name": "Batman 1989 Batmobile",
+      "year": 2027
     },
     {
-      "id": "16776-1",
-      "name": "Posable Minifigure Light",
-      "year": 2026
+      "id": "30753-1",
+      "name": "Thor's Goat Boat",
+      "year": 2027
     },
     {
-      "id": "16819-1",
-      "name": "Eat. Sleep. Build. Repeat. Mug",
-      "year": 2026
+      "id": "30757-1",
+      "name": "The Desert Attack",
+      "year": 2027
     },
     {
-      "id": "53880-1",
-      "name": "Easter Coloring Creativity Set",
-      "year": 2026
+      "id": "30761-1",
+      "name": "Sun, Earth and Moon in Orbit Mini-Build",
+      "year": 2027
     },
     {
-      "id": "53886-1",
-      "name": "AirTag Holder 2 x 2 Square (All Colors)",
-      "year": 2026
+      "id": "31395-1",
+      "name": "Cute Animals: Baby Penguins",
+      "year": 2027
     },
     {
-      "id": "54024-1",
-      "name": "Marker (All Colors)",
-      "year": 2026
+      "id": "31396-1",
+      "name": "Magical Mermaid",
+      "year": 2027
     },
     {
-      "id": "PP16437LEGMVN-1",
-      "name": "Blue Astronaut Minifigure Light",
-      "year": 2026
+      "id": "31397-1",
+      "name": "Kawaii Style Bento Box",
+      "year": 2027
     },
     {
-      "id": "PP16438LEGMVN-1",
-      "name": "Minifigure Light",
-      "year": 2026
+      "id": "31398-1",
+      "name": "Mecha Super Robot",
+      "year": 2027
     },
     {
-      "id": "REINDEER-1",
-      "name": "Festive Reindeer",
+      "id": "31399-1",
+      "name": "Micro Cyber Spaceship",
+      "year": 2027
+    },
+    {
+      "id": "31400-1",
+      "name": "Cute Animals: Playful Bunny",
+      "year": 2027
+    },
+    {
+      "id": "31401-1",
+      "name": "Wild Animals: Tropical Macaw Parrot",
+      "year": 2027
+    },
+    {
+      "id": "31403-1",
+      "name": "Cool Skateboard Deck Art",
+      "year": 2027
+    },
+    {
+      "id": "31404-1",
+      "name": "Music Decor: Beautiful Pink Guitar",
+      "year": 2027
+    },
+    {
+      "id": "31411-1",
+      "name": "Beautiful Butterflies with a Flower",
+      "year": 2027
+    },
+    {
+      "id": "40977-1",
+      "name": "Hearts of Love",
+      "year": 2027
+    },
+    {
+      "id": "40993-1",
+      "name": "Hula Stitch & Experiment 626",
+      "year": 2027
+    },
+    {
+      "id": "40994-1",
+      "name": "Batman Figures 10th Anniversary",
+      "year": 2027
+    },
+    {
+      "id": "40995-1",
+      "name": "The Lord of the Rings: Heroes & Villains Figures",
+      "year": 2027
+    },
+    {
+      "id": "42243-0",
+      "name": "Mighty Machines Series 2 - Random Box",
+      "year": 2027
+    },
+    {
+      "id": "42244-1",
+      "name": "Dune Buggy",
+      "year": 2027
+    },
+    {
+      "id": "42246-1",
+      "name": "Monster Jam Classroom Crusher Pull-Back",
+      "year": 2027
+    },
+    {
+      "id": "42247-1",
+      "name": "Monster Jam DinoSPIKE Pull-Back",
+      "year": 2027
+    },
+    {
+      "id": "42706-1",
+      "name": "Baby Panda Playground",
+      "year": 2027
+    },
+    {
+      "id": "42708-1",
+      "name": "Bunny Spring Picnic",
+      "year": 2027
+    },
+    {
+      "id": "42711-1",
+      "name": "Handbag & Accessories Shop",
+      "year": 2027
+    },
+    {
+      "id": "42712-1",
+      "name": "Dog Fashion Show",
+      "year": 2027
+    },
+    {
+      "id": "42713-1",
+      "name": "Yummy Donut Truck",
+      "year": 2027
+    },
+    {
+      "id": "42714-1",
+      "name": "Birthday Party Cupcake",
+      "year": 2027
+    },
+    {
+      "id": "42715-1",
+      "name": "Heartlake City Chocolate & Candy Store",
+      "year": 2027
+    },
+    {
+      "id": "42726-1",
+      "name": "Birthday Pajama Party",
+      "year": 2027
+    },
+    {
+      "id": "42728-1",
+      "name": "Heartlake City Art & Design School",
+      "year": 2027
+    },
+    {
+      "id": "43308-1",
+      "name": "Twirling Elsa & Snowgies",
+      "year": 2027
+    },
+    {
+      "id": "43309-1",
+      "name": "Twirling Olaf & Bruni",
+      "year": 2027
+    },
+    {
+      "id": "43310-1",
+      "name": "Aurora's Mini Castle",
+      "year": 2027
+    },
+    {
+      "id": "43311-1",
+      "name": "Jasmine's Mini Palace",
+      "year": 2027
+    },
+    {
+      "id": "43313-1",
+      "name": "Ariel's Magical Underwater Palace",
+      "year": 2027
+    },
+    {
+      "id": "43314-1",
+      "name": "Cats and Dogs Magical Castle Fun",
+      "year": 2027
+    },
+    {
+      "id": "43315-1",
+      "name": "Elsa and The Nokk's Adventure",
+      "year": 2027
+    },
+    {
+      "id": "43324-1",
+      "name": "Lady and the Tramp",
+      "year": 2027
+    },
+    {
+      "id": "43332-1",
+      "name": "Zootopia's Judy & Nick",
+      "year": 2027
+    },
+    {
+      "id": "43340-1",
+      "name": "Sulley, Mike & Boo",
+      "year": 2027
+    },
+    {
+      "id": "60513-1",
+      "name": "Rides - The LEGO Van",
+      "year": 2027
+    },
+    {
+      "id": "60514-1",
+      "name": "Rides - Garbage Recycling Truck",
+      "year": 2027
+    },
+    {
+      "id": "60515-1",
+      "name": "Popcorn Tuk-Tuk",
+      "year": 2027
+    },
+    {
+      "id": "60516-1",
+      "name": "Green Stunt Plane",
+      "year": 2027
+    },
+    {
+      "id": "60517-1",
+      "name": "Dump Truck, Bulldozer & Cement Mixer",
+      "year": 2027
+    },
+    {
+      "id": "60518-1",
+      "name": "Off-Road Truck",
+      "year": 2027
+    },
+    {
+      "id": "60520-1",
+      "name": "Panda Tour Bus",
+      "year": 2027
+    },
+    {
+      "id": "60521-1",
+      "name": "Race Car vs. Speed Boat",
+      "year": 2027
+    },
+    {
+      "id": "60532-1",
+      "name": "Police Car Chase",
+      "year": 2027
+    },
+    {
+      "id": "60533-1",
+      "name": "Police Helicopter Prison Break",
+      "year": 2027
+    },
+    {
+      "id": "60534-1",
+      "name": "Police Truck & Undercover Police Car",
+      "year": 2027
+    },
+    {
+      "id": "60535-1",
+      "name": "Modular Police Station with Police Car",
+      "year": 2027
+    },
+    {
+      "id": "60536-1",
+      "name": "High Speed Electric Passenger Train",
+      "year": 2027
+    },
+    {
+      "id": "60539-1",
+      "name": "Interstellar Space Shuttle",
+      "year": 2027
+    },
+    {
+      "id": "60541-1",
+      "name": "Fire, Police & Construction Parade Truck",
+      "year": 2027
+    },
+    {
+      "id": "71054-0",
+      "name": "Series 30 - Random Box",
+      "year": 2027
+    },
+    {
+      "id": "71054-14",
+      "name": "Series 30 - Sealed Box",
+      "year": 2027
+    },
+    {
+      "id": "71876-1",
+      "name": "Kai's Red Fire Dragon",
+      "year": 2027
+    },
+    {
+      "id": "71877-1",
+      "name": "Jay's Transforming Jet",
+      "year": 2027
+    },
+    {
+      "id": "71879-1",
+      "name": "Zane's Transforming Mech",
+      "year": 2027
+    },
+    {
+      "id": "71880-1",
+      "name": "Arin's Transforming Bike",
+      "year": 2027
+    },
+    {
+      "id": "71881-1",
+      "name": "Kai's Dual Pull-Back Racers",
+      "year": 2027
+    },
+    {
+      "id": "71882-1",
+      "name": "Gardoz the Transforming Dragon",
+      "year": 2027
+    },
+    {
+      "id": "71883-1",
+      "name": "Destiny's Bounty",
+      "year": 2027
+    },
+    {
+      "id": "71889-1",
+      "name": "Earth Mech Battle Unit",
+      "year": 2027
+    },
+    {
+      "id": "72118-1",
+      "name": "All-in-One Activator (with SMART Brick)",
+      "year": 2027
+    },
+    {
+      "id": "75463-1",
+      "name": "Luke Skywalker's X-Wing Microfighter",
+      "year": 2027
+    },
+    {
+      "id": "75464-1",
+      "name": "Anakin Skywalker's Jedi Starfighter",
+      "year": 2027
+    },
+    {
+      "id": "75476-1",
+      "name": "Endor Battle Pack",
+      "year": 2027
+    },
+    {
+      "id": "76479-1",
+      "name": "Harry Meets Dobby",
+      "year": 2027
+    },
+    {
+      "id": "76483-1",
+      "name": "First Year at Hogwarts Castle",
+      "year": 2027
+    },
+    {
+      "id": "77280-1",
+      "name": "Lamborghini Fenomeno Super Sports Car",
+      "year": 2027
+    },
+    {
+      "id": "L0002229-1",
+      "name": "Policeman and Robber",
       "year": 2026
     }
   ]

@@ -1,122 +1,14 @@
 {
-  "fetchedAt": "2026-12-01T23:19:32.897Z",
-  "totalFigs": 17403,
+  "fetchedAt": "2026-12-03T04:27:23.219Z",
+  "totalFigs": 17405,
   "newFigsLastRun": [
     {
-      "id": "fig-018307",
-      "name": "Mrs. Claus, Gold"
+      "id": "fig-018341",
+      "name": "Police Officer, Bright Light Blue Torso, Dark Blue Legs, Dark Blue Cap"
     },
     {
-      "id": "fig-018308",
-      "name": "Christmas Tree Costume Fan"
-    },
-    {
-      "id": "fig-018309",
-      "name": "Frankenstein's Monster"
-    },
-    {
-      "id": "fig-018310",
-      "name": "Zombie, Dark Red Dress"
-    },
-    {
-      "id": "fig-018311",
-      "name": "Young Lloyd ZX"
-    },
-    {
-      "id": "fig-018312",
-      "name": "Young Sora"
-    },
-    {
-      "id": "fig-018314",
-      "name": "Young Arin"
-    },
-    {
-      "id": "fig-018315",
-      "name": "Mystake, Oni"
-    },
-    {
-      "id": "fig-018316",
-      "name": "Werewolf Costume Fan"
-    },
-    {
-      "id": "fig-018318",
-      "name": "Nya, Bright Light Blue Kimono"
-    },
-    {
-      "id": "fig-018320",
-      "name": "Dareth, Reddish Brown Robe"
-    },
-    {
-      "id": "fig-018322",
-      "name": "P.I.X.A.L., Dark Purple"
-    },
-    {
-      "id": "fig-018323",
-      "name": "Ghost Lady"
-    },
-    {
-      "id": "fig-018324",
-      "name": "Mummy Costume Fan"
-    },
-    {
-      "id": "fig-018326",
-      "name": "Santa, Gold"
-    },
-    {
-      "id": "fig-018327",
-      "name": "Elf, Green/Lime Sweater"
-    },
-    {
-      "id": "fig-018328",
-      "name": "Mrs. Claus, Red Skirt"
-    },
-    {
-      "id": "fig-018329",
-      "name": "Witch Girl"
-    },
-    {
-      "id": "fig-018330",
-      "name": "Pink Reindeer Costume Fan"
-    },
-    {
-      "id": "fig-018331",
-      "name": "Witch"
-    },
-    {
-      "id": "fig-018332",
-      "name": "Jack-'o-Lantern Scarecrow Suit Guy"
-    },
-    {
-      "id": "fig-018333",
-      "name": "Birthday Brick Suit Girl"
-    },
-    {
-      "id": "fig-018334",
-      "name": "Chocolate Cake Suit Guy"
-    },
-    {
-      "id": "fig-018335",
-      "name": "Chicken Suit Boy"
-    },
-    {
-      "id": "fig-018336",
-      "name": "Birthday Clown"
-    },
-    {
-      "id": "fig-018337",
-      "name": "Bat Suit Boy"
-    },
-    {
-      "id": "fig-018338",
-      "name": "La Catrina"
-    },
-    {
-      "id": "fig-018339",
-      "name": "Fairy Girl"
-    },
-    {
-      "id": "fig-018340",
-      "name": "Clown Kid"
+      "id": "fig-018342",
+      "name": "Criminal, White Torso, Orange Legs, Dark Bluish Gray Hat"
     }
   ]
 }
