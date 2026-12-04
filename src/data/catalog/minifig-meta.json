@@ -1,14 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T04:27:23.219Z",
+  "fetchedAt": "2026-12-04T05:39:12.818Z",
   "totalFigs": 17405,
-  "newFigsLastRun": [
-    {
-      "id": "fig-018341",
-      "name": "Police Officer, Bright Light Blue Torso, Dark Blue Legs, Dark Blue Cap"
-    },
-    {
-      "id": "fig-018342",
-      "name": "Criminal, White Torso, Orange Legs, Dark Bluish Gray Hat"
-    }
-  ]
+  "newFigsLastRun": []
 }
