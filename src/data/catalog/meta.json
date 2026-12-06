@@ -1,37 +1,6 @@
 {
-  "fetchedAt": "2026-12-05T13:55:27.638Z",
+  "fetchedAt": "2026-12-06T14:04:47.426Z",
   "totalSets": 28864,
   "totalThemes": 499,
-  "newSetsLastRun": [
-    {
-      "id": "42248-1",
-      "name": "Ferrari F80",
-      "year": 2027
-    },
-    {
-      "id": "40904-1",
-      "name": "Festive Gingerbread Lantern",
-      "year": 2026
-    },
-    {
-      "id": "BRICKCON-1",
-      "name": "Pokéball",
-      "year": 2026
-    },
-    {
-      "id": "L0002243-1",
-      "name": "Sandcrawler",
-      "year": 2026
-    },
-    {
-      "id": "CREATORSTICKER-1",
-      "name": "Creator 3-in-1 Sticker Sheet",
-      "year": 2006
-    },
-    {
-      "id": "WALLSIGN-1",
-      "name": "12\"x12\" Lego Logo Wall Sign",
-      "year": 2002
-    }
-  ]
+  "newSetsLastRun": []
 }
