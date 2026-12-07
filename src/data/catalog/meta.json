@@ -1,6 +1,22 @@
 {
-  "fetchedAt": "2026-12-06T14:04:47.426Z",
-  "totalSets": 28864,
+  "fetchedAt": "2026-12-07T16:30:54.921Z",
+  "totalSets": 28866,
   "totalThemes": 499,
-  "newSetsLastRun": []
+  "newSetsLastRun": [
+    {
+      "id": "42243-10",
+      "name": "Mighty Machines Series 1 - Sealed Box",
+      "year": 2027
+    },
+    {
+      "id": "4000050-1",
+      "name": "LEGO Operaciones de México",
+      "year": 2026
+    },
+    {
+      "id": "NEWARK-1",
+      "name": "LEGO Store Grand Opening Exclusive Set, Christiana Mall, Newark, DE",
+      "year": 2010
+    }
+  ]
 }
