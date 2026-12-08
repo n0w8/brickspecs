@@ -1,22 +1,52 @@
 {
-  "fetchedAt": "2026-12-07T16:30:54.921Z",
-  "totalSets": 28866,
+  "fetchedAt": "2026-12-08T16:05:27.494Z",
+  "totalSets": 28875,
   "totalThemes": 499,
   "newSetsLastRun": [
     {
-      "id": "42243-10",
-      "name": "Mighty Machines Series 1 - Sealed Box",
+      "id": "9780241845899-1",
+      "name": "Would You Rather? Christmas",
       "year": 2027
     },
     {
-      "id": "4000050-1",
-      "name": "LEGO Operaciones de México",
+      "id": "9780241845943-1",
+      "name": "Disney: Frozen: Playscenes",
+      "year": 2027
+    },
+    {
+      "id": "9780241846001-1",
+      "name": "Disney Visual Dictionary",
+      "year": 2027
+    },
+    {
+      "id": "9781837252831-1",
+      "name": "City: Where's My Popcorn? A Search and Find Adventure",
+      "year": 2027
+    },
+    {
+      "id": "9781837252930-1",
+      "name": "5-Minute Cute Builds",
+      "year": 2027
+    },
+    {
+      "id": "BRICKCON-2",
+      "name": "Premier Ball",
       "year": 2026
     },
     {
-      "id": "NEWARK-1",
-      "name": "LEGO Store Grand Opening Exclusive Set, Christiana Mall, Newark, DE",
-      "year": 2010
+      "id": "6586965-1",
+      "name": "Play Day 2025 - Duck Marionette",
+      "year": 2025
+    },
+    {
+      "id": "PHARRELL-1",
+      "name": "Brick by Brick Poster",
+      "year": 2024
+    },
+    {
+      "id": "6490364-1",
+      "name": "Together We Can",
+      "year": 2023
     }
   ]
 }
