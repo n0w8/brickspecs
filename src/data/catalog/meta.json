@@ -1,51 +1,46 @@
 {
-  "fetchedAt": "2026-12-08T16:05:27.494Z",
-  "totalSets": 28875,
+  "fetchedAt": "2026-12-09T18:34:44.028Z",
+  "totalSets": 28882,
   "totalThemes": 499,
   "newSetsLastRun": [
     {
-      "id": "9780241845899-1",
-      "name": "Would You Rather? Christmas",
+      "id": "11391-1",
+      "name": "Clock Tower",
       "year": 2027
     },
     {
-      "id": "9780241845943-1",
-      "name": "Disney: Frozen: Playscenes",
+      "id": "31222-1",
+      "name": "Vincent van Gogh – Almond Blossom",
       "year": 2027
     },
     {
-      "id": "9780241846001-1",
-      "name": "Disney Visual Dictionary",
-      "year": 2027
-    },
-    {
-      "id": "9781837252831-1",
-      "name": "City: Where's My Popcorn? A Search and Find Adventure",
-      "year": 2027
-    },
-    {
-      "id": "9781837252930-1",
-      "name": "5-Minute Cute Builds",
-      "year": 2027
-    },
-    {
-      "id": "BRICKCON-2",
-      "name": "Premier Ball",
+      "id": "6679942-1",
+      "name": "Santa",
       "year": 2026
     },
     {
-      "id": "6586965-1",
-      "name": "Play Day 2025 - Duck Marionette",
+      "id": "9788325348427-1",
+      "name": "Jurassic World: Time to Play",
       "year": 2025
     },
     {
-      "id": "PHARRELL-1",
-      "name": "Brick by Brick Poster",
+      "id": "6532690-1",
+      "name": "Reindeer",
       "year": 2024
     },
     {
-      "id": "6490364-1",
-      "name": "Together We Can",
+      "id": "6532691-1",
+      "name": "Gingerbread House",
+      "year": 2024
+    },
+    {
+      "id": "702421PL-1",
+      "name": "Ninjago Trading Card Game Series 9: Dragons Rising - Booster Pack [Polish]",
+      "year": 2024
+    },
+    {
+      "id": "TIMELEGO021EN-1",
+      "name": "90 Years of Play Card Game",
       "year": 2023
     }
   ]
