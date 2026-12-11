@@ -1,37 +1,12 @@
 {
-  "fetchedAt": "2026-12-10T20:26:01.279Z",
-  "totalSets": 28887,
+  "fetchedAt": "2026-12-11T21:34:52.024Z",
+  "totalSets": 28888,
   "totalThemes": 499,
   "newSetsLastRun": [
     {
-      "id": "11394-1",
-      "name": "French Bulldog Puppy",
+      "id": "67021-1",
+      "name": "Doctor Doom Collectors' Edition",
       "year": 2027
-    },
-    {
-      "id": "43057-1",
-      "name": "F1 Race Week Calendar 2027",
-      "year": 2027
-    },
-    {
-      "id": "43058-1",
-      "name": "Ferrari SF-26 F1 Car",
-      "year": 2027
-    },
-    {
-      "id": "43059-1",
-      "name": "Cadillac MAC-26 F1 Car",
-      "year": 2027
-    },
-    {
-      "id": "6680479-1",
-      "name": "Dreidal",
-      "year": 2026
-    },
-    {
-      "id": "6685803-1",
-      "name": "Ugly Sweater",
-      "year": 2026
     }
   ]
 }
