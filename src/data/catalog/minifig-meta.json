@@ -1,34 +1,38 @@
 {
-  "fetchedAt": "2026-12-11T21:34:52.686Z",
-  "totalFigs": 17412,
+  "fetchedAt": "2026-12-12T20:17:11.617Z",
+  "totalFigs": 17420,
   "newFigsLastRun": [
     {
-      "id": "fig-018343",
-      "name": "17th Century Soldier"
+      "id": "fig-018350",
+      "name": "Robot Costume Fan"
     },
     {
-      "id": "fig-018344",
-      "name": "Pirate Surfer"
+      "id": "fig-018351",
+      "name": "Coral Brick Costume"
     },
     {
-      "id": "fig-018345",
-      "name": "Hip-Hop Fan"
+      "id": "fig-018352",
+      "name": "Elephant Costume Fan"
     },
     {
-      "id": "fig-018346",
-      "name": "Tooth Fairy"
+      "id": "fig-018353",
+      "name": "Stunt Driver"
     },
     {
-      "id": "fig-018347",
-      "name": "Caveman "
+      "id": "fig-018354",
+      "name": "Firefighter"
     },
     {
-      "id": "fig-018348",
-      "name": "Farmer Kid"
+      "id": "fig-018355",
+      "name": "Backpacker"
     },
     {
-      "id": "fig-018349",
-      "name": "Wildlife Rescuer"
+      "id": "fig-018356",
+      "name": "Pilot"
+    },
+    {
+      "id": "fig-018358",
+      "name": "Santa Claus"
     }
   ]
 }
