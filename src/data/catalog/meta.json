@@ -1,6 +1,42 @@
 {
-  "fetchedAt": "2026-12-12T20:17:09.837Z",
-  "totalSets": 28888,
+  "fetchedAt": "2026-12-13T19:38:02.249Z",
+  "totalSets": 28891,
   "totalThemes": 499,
-  "newSetsLastRun": []
+  "newSetsLastRun": [
+    {
+      "id": "5010882-1",
+      "name": "School Day Build and Play",
+      "year": 2026
+    },
+    {
+      "id": "5010883-1",
+      "name": "Marvel Super Heroes: Spider-Man in Action",
+      "year": 2026
+    },
+    {
+      "id": "5010930-1",
+      "name": "Minecraft: The End Adventure: Search & Find Sticker Activity",
+      "year": 2026
+    },
+    {
+      "id": "5010931-1",
+      "name": "Duplo: Number Train",
+      "year": 2026
+    },
+    {
+      "id": "L0002210-1",
+      "name": "Kai",
+      "year": 2026
+    },
+    {
+      "id": "L0002275-1",
+      "name": "Batmobile",
+      "year": 2026
+    },
+    {
+      "id": "L0002281-1",
+      "name": "Ant-Man with Brick",
+      "year": 2026
+    }
+  ]
 }
