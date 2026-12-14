@@ -1,42 +1,82 @@
 {
-  "fetchedAt": "2026-12-13T19:38:02.249Z",
-  "totalSets": 28891,
+  "fetchedAt": "2026-12-14T21:50:44.717Z",
+  "totalSets": 28905,
   "totalThemes": 499,
   "newSetsLastRun": [
     {
-      "id": "5010882-1",
-      "name": "School Day Build and Play",
-      "year": 2026
+      "id": "71054-1",
+      "name": "Spring Elf",
+      "year": 2027
     },
     {
-      "id": "5010883-1",
-      "name": "Marvel Super Heroes: Spider-Man in Action",
-      "year": 2026
+      "id": "71054-10",
+      "name": "Teddy Bear Fan",
+      "year": 2027
     },
     {
-      "id": "5010930-1",
-      "name": "Minecraft: The End Adventure: Search & Find Sticker Activity",
-      "year": 2026
+      "id": "71054-11",
+      "name": "Dog Agility Trainer",
+      "year": 2027
     },
     {
-      "id": "5010931-1",
-      "name": "Duplo: Number Train",
-      "year": 2026
+      "id": "71054-12",
+      "name": "Gameshow Host",
+      "year": 2027
     },
     {
-      "id": "L0002210-1",
-      "name": "Kai",
-      "year": 2026
+      "id": "71054-13",
+      "name": "Series 30 - Complete - All Sets",
+      "year": 2027
     },
     {
-      "id": "L0002275-1",
-      "name": "Batmobile",
-      "year": 2026
+      "id": "71054-2",
+      "name": "Florist",
+      "year": 2027
     },
     {
-      "id": "L0002281-1",
-      "name": "Ant-Man with Brick",
-      "year": 2026
+      "id": "71054-3",
+      "name": "Champion Knight",
+      "year": 2027
+    },
+    {
+      "id": "71054-4",
+      "name": "Spa Customer",
+      "year": 2027
+    },
+    {
+      "id": "71054-5",
+      "name": "Cyber Samurai",
+      "year": 2027
+    },
+    {
+      "id": "71054-6",
+      "name": "Neo Drifter",
+      "year": 2027
+    },
+    {
+      "id": "71054-7",
+      "name": "Kaiju Crab Monster",
+      "year": 2027
+    },
+    {
+      "id": "71054-8",
+      "name": "Gondola Fan",
+      "year": 2027
+    },
+    {
+      "id": "71054-9",
+      "name": "Treehouse Defender",
+      "year": 2027
+    },
+    {
+      "id": "Pick-a-Brick-2027",
+      "name": "2026 Pick-a-Brick and Bricks & Pieces Parts",
+      "year": 2027
+    },
+    {
+      "id": "5006071-1",
+      "name": "Zombie Key Light",
+      "year": 2018
     }
   ]
 }
