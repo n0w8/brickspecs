@@ -1,6 +1,217 @@
 {
-  "fetchedAt": "2026-12-16T15:42:40.266Z",
-  "totalSets": 28906,
+  "fetchedAt": "2026-12-17T11:20:32.998Z",
+  "totalSets": 28948,
   "totalThemes": 499,
-  "newSetsLastRun": []
+  "newSetsLastRun": [
+    {
+      "id": "9789002289484-1",
+      "name": "Magische Drakenverhalen: De Legende van Yinglong",
+      "year": 2027
+    },
+    {
+      "id": "9789002289491-1",
+      "name": "Magische Drakenverhalen: De Legende van Wawel",
+      "year": 2027
+    },
+    {
+      "id": "114596-1",
+      "name": "Paris Passport Holder",
+      "year": 2026
+    },
+    {
+      "id": "114781-1",
+      "name": "Barcelona Passport Holder",
+      "year": 2026
+    },
+    {
+      "id": "115886-1",
+      "name": "Dubai Pen - Red",
+      "year": 2026
+    },
+    {
+      "id": "115888-1",
+      "name": "Dubai Pen - Nougat",
+      "year": 2026
+    },
+    {
+      "id": "115890-1",
+      "name": "Dubai Magnet - Guy",
+      "year": 2026
+    },
+    {
+      "id": "115891-1",
+      "name": "Dubai Magnet - Lady Yellow",
+      "year": 2026
+    },
+    {
+      "id": "115892-1",
+      "name": "Dubai Magnet - Couple Red",
+      "year": 2026
+    },
+    {
+      "id": "115894-1",
+      "name": "Dubai Magnet - Red Heart",
+      "year": 2026
+    },
+    {
+      "id": "115895-1",
+      "name": "Dubai Magnet - Orange Festival",
+      "year": 2026
+    },
+    {
+      "id": "115896-1",
+      "name": "Dubai Magnet - Beige Festival",
+      "year": 2026
+    },
+    {
+      "id": "115897-1",
+      "name": "Dubai Passport Holder",
+      "year": 2026
+    },
+    {
+      "id": "115899-1",
+      "name": "Dubai Adult Cap",
+      "year": 2026
+    },
+    {
+      "id": "115901-1",
+      "name": "Dubai Tote Bag",
+      "year": 2026
+    },
+    {
+      "id": "115902-1",
+      "name": "Dubai Water Bottle - Red",
+      "year": 2026
+    },
+    {
+      "id": "115903-1",
+      "name": "Dubai Water Bottle - Yellow",
+      "year": 2026
+    },
+    {
+      "id": "24110-1",
+      "name": "Surprise Bauble Gift 2026",
+      "year": 2026
+    },
+    {
+      "id": "261413-1",
+      "name": "Today I Feel Shopping Bag (Blue)",
+      "year": 2026
+    },
+    {
+      "id": "261414-1",
+      "name": "Botanical Shopping Bag",
+      "year": 2026
+    },
+    {
+      "id": "261415-1",
+      "name": "Minifigures Shopping Bag (Red)",
+      "year": 2026
+    },
+    {
+      "id": "261416-1",
+      "name": "Christmas Shopping Bag",
+      "year": 2026
+    },
+    {
+      "id": "6643519-1",
+      "name": "Easter Sticker Sheet",
+      "year": 2026
+    },
+    {
+      "id": "6698440-1",
+      "name": "Christmas Sticker Labels",
+      "year": 2026
+    },
+    {
+      "id": "JFA110426L048246-1",
+      "name": "Preschool Throw",
+      "year": 2026
+    },
+    {
+      "id": "JFA111025L047707-1",
+      "name": "Character Pillow & Throw Set",
+      "year": 2026
+    },
+    {
+      "id": "KNX81959000061-1",
+      "name": "Today I Feel Shopping Bag (White)",
+      "year": 2026
+    },
+    {
+      "id": "KNX81959000065-1",
+      "name": "Fortnite Shopping Bag",
+      "year": 2026
+    },
+    {
+      "id": "2000482-1",
+      "name": "FLL Discover Trophy",
+      "year": 2023
+    },
+    {
+      "id": "191908686257-1",
+      "name": "Puffer Throw - Green",
+      "year": 2021
+    },
+    {
+      "id": "191908686738-1",
+      "name": "Coasters - 5 Piece Set (Yellow, Pink, Orange and Red)",
+      "year": 2021
+    },
+    {
+      "id": "195994524332-1",
+      "name": "Adult Beanie - Pink",
+      "year": 2021
+    },
+    {
+      "id": "6372025-1",
+      "name": "Classic Around the World Poster",
+      "year": 2021
+    },
+    {
+      "id": "6386618-1",
+      "name": "City Stuntz Motorcycles Sticker Sheet",
+      "year": 2021
+    },
+    {
+      "id": "6386619-1",
+      "name": "City Stuntz Race Course Sticker Sheet",
+      "year": 2021
+    },
+    {
+      "id": "6342453-1",
+      "name": "Friends Jungle Poster",
+      "year": 2020
+    },
+    {
+      "id": "A3627C-1",
+      "name": "Jurassic World Silky Soft Throw",
+      "year": 2018
+    },
+    {
+      "id": "6191185-1",
+      "name": "Friends Sticker Sheet",
+      "year": 2017
+    },
+    {
+      "id": "6246172-1",
+      "name": "Friends Go-Kart Sticker Sheet",
+      "year": 2017
+    },
+    {
+      "id": "6126264-1",
+      "name": "City Deep Sea Explorers Sticker Sheet",
+      "year": 2015
+    },
+    {
+      "id": "6126811-1",
+      "name": "Ninjago Possession Sticker Sheet",
+      "year": 2015
+    },
+    {
+      "id": "4530147-1",
+      "name": "City School Book Labels",
+      "year": 2008
+    }
+  ]
 }
