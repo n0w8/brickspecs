@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-18T10:53:03.073Z",
+  "fetchedAt": "2026-12-19T10:24:25.754Z",
   "totalSets": 28950,
   "totalThemes": 499,
-  "newSetsLastRun": [
-    {
-      "id": "50028-1",
-      "name": "Year of the Goat",
-      "year": 2026
-    },
-    {
-      "id": "5009898-2",
-      "name": "Minifigure Shaped Cushion",
-      "year": 2026
-    }
-  ]
+  "newSetsLastRun": []
 }
