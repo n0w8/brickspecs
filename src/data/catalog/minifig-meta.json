@@ -1,5 +1,10 @@
 {
-  "fetchedAt": "2026-12-19T10:24:26.590Z",
-  "totalFigs": 17421,
-  "newFigsLastRun": []
+  "fetchedAt": "2026-12-20T10:30:11.058Z",
+  "totalFigs": 17422,
+  "newFigsLastRun": [
+    {
+      "id": "fig-018361",
+      "name": "Armorsmith, Armor"
+    }
+  ]
 }

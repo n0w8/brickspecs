@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-12-19T10:24:25.754Z",
-  "totalSets": 28950,
+  "fetchedAt": "2026-12-20T10:30:09.914Z",
+  "totalSets": 28952,
   "totalThemes": 499,
-  "newSetsLastRun": []
+  "newSetsLastRun": [
+    {
+      "id": "L0002259-1",
+      "name": "Hero with Zombie and Slime",
+      "year": 2026
+    },
+    {
+      "id": "L0002263-1",
+      "name": "Raptor with Nest",
+      "year": 2026
+    }
+  ]
 }
