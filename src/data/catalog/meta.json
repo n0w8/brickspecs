@@ -1,17 +1,197 @@
 {
-  "fetchedAt": "2026-12-21T12:28:44.968Z",
-  "totalSets": 28953,
+  "fetchedAt": "2026-12-22T12:19:27.470Z",
+  "totalSets": 28989,
   "totalThemes": 499,
   "newSetsLastRun": [
     {
-      "id": "71054-15",
-      "name": "Series 30 - Tower Box",
+      "id": "67003-1",
+      "name": "Mech Battle: Doctor Doom vs. Thor",
       "year": 2027
     },
     {
-      "id": "5009559-1",
-      "name": "Botanicals Stationery Box Set",
-      "year": 2025
+      "id": "117390-1",
+      "name": "Lego Bag",
+      "year": 2026
+    },
+    {
+      "id": "32281447533-1",
+      "name": "Gray Star Wars Duvet Set - 3 Piece Twin",
+      "year": 2026
+    },
+    {
+      "id": "32281447540-1",
+      "name": "Gray Star Wars Duvet Set - 4 Piece Full",
+      "year": 2026
+    },
+    {
+      "id": "32281447557-1",
+      "name": "Gray Star Wars Duvet Set - 4 Piece Queen",
+      "year": 2026
+    },
+    {
+      "id": "32281447564-1",
+      "name": "Blue Star Wars Duvet Set - 5 Piece Twin",
+      "year": 2026
+    },
+    {
+      "id": "32281447571-1",
+      "name": "Blue Star Wars Duvet Set - 7 Piece Full",
+      "year": 2026
+    },
+    {
+      "id": "32281447588-1",
+      "name": "Blue Star Wars Duvet Set - 7 Piece Queen",
+      "year": 2026
+    },
+    {
+      "id": "32281447656-1",
+      "name": "Blue Kids Plush Throw Travel Blanket",
+      "year": 2026
+    },
+    {
+      "id": "32281447663-1",
+      "name": "Blue Kids Plush Throw Blanket",
+      "year": 2026
+    },
+    {
+      "id": "32281447670-1",
+      "name": "Large Blue Kids Plush Throw Blanket",
+      "year": 2026
+    },
+    {
+      "id": "32281447687-1",
+      "name": "White Kids Plush Throw Travel Blanket",
+      "year": 2026
+    },
+    {
+      "id": "32281447694-1",
+      "name": "White Kids Plush Throw Blanket",
+      "year": 2026
+    },
+    {
+      "id": "32281447700-1",
+      "name": "Large White Kids Plush Throw Blanket",
+      "year": 2026
+    },
+    {
+      "id": "32281447748-1",
+      "name": "Green Kids Plush Throw Travel Blanket",
+      "year": 2026
+    },
+    {
+      "id": "32281447809-1",
+      "name": "Teal Duvet Set - 3 Piece Twin",
+      "year": 2026
+    },
+    {
+      "id": "32281447816-1",
+      "name": "Teal Duvet Set - 4 Piece Full",
+      "year": 2026
+    },
+    {
+      "id": "32281447823-1",
+      "name": "Teal Duvet Set - 4 Piece Queen",
+      "year": 2026
+    },
+    {
+      "id": "76469-1-s1",
+      "name": "Dobby’s Wicked Trainer",
+      "year": 2026
+    },
+    {
+      "id": "76469-1-s2",
+      "name": "Tom Riddle's Diary and Sock",
+      "year": 2026
+    },
+    {
+      "id": "76469-1-s3",
+      "name": "Skele-Gro Potion Bottle",
+      "year": 2026
+    },
+    {
+      "id": "76469-1-s5",
+      "name": "The Slytherin Locket",
+      "year": 2026
+    },
+    {
+      "id": "76469-1-s6",
+      "name": "Fork",
+      "year": 2026
+    },
+    {
+      "id": "DUVET-1",
+      "name": "White Duvet Set - 7 Piece Full",
+      "year": 2026
+    },
+    {
+      "id": "DUVET-2",
+      "name": "White Duvet Set - 7 Piece Queen",
+      "year": 2026
+    },
+    {
+      "id": "THROW-10",
+      "name": "Multi Kids Plush Throw Blanket",
+      "year": 2026
+    },
+    {
+      "id": "THROW-12",
+      "name": "Star Wars Multi Kids Plush Throw Travel Blanket",
+      "year": 2026
+    },
+    {
+      "id": "THROW-15",
+      "name": "Star Wars Multi Kids Plush Throw Blanket",
+      "year": 2026
+    },
+    {
+      "id": "THROW-16",
+      "name": "Large Star Wars Multi Kids Plush Throw Blanket",
+      "year": 2026
+    },
+    {
+      "id": "THROW-7",
+      "name": "Multi Kids Plush Throw Travel Blanket",
+      "year": 2026
+    },
+    {
+      "id": "THROW-8",
+      "name": "Multi Kids Bath Pool Beach Towel",
+      "year": 2026
+    },
+    {
+      "id": "THROW-9",
+      "name": "Large Multi Kids Plush Throw Blanket",
+      "year": 2026
+    },
+    {
+      "id": "TOWEL-4",
+      "name": "Blue Kids Bath Pool Beach Towel",
+      "year": 2026
+    },
+    {
+      "id": "TOWEL-5",
+      "name": "Orange Kids Bath Pool Beach Towel",
+      "year": 2026
+    },
+    {
+      "id": "TOWEL-6",
+      "name": "Blue Kids Bath Pool Beach Towel",
+      "year": 2026
+    },
+    {
+      "id": "4151850-1",
+      "name": "Bionicle Toa Nuva Reconstruct Trading Card Game 1 : Gali Nuva & Kopaka Nuva",
+      "year": 2002
+    },
+    {
+      "id": "4151851-1",
+      "name": "Bionicle Toa Nuva Reconstruct Trading Card Game 2 : Onua Nuva & Lewa Nuva",
+      "year": 2002
+    },
+    {
+      "id": "4151852-1",
+      "name": "Bionicle Toa Nuva Reconstruct Trading Card Game 3 : Pohatu Nuva & Tahu Nuva",
+      "year": 2002
     }
   ]
 }
