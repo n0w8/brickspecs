@@ -1,197 +1,102 @@
 {
-  "fetchedAt": "2026-12-22T12:19:27.470Z",
-  "totalSets": 28989,
+  "fetchedAt": "2026-12-23T11:55:33.217Z",
+  "totalSets": 29001,
   "totalThemes": 499,
   "newSetsLastRun": [
     {
-      "id": "67003-1",
-      "name": "Mech Battle: Doctor Doom vs. Thor",
+      "id": "43036-1",
+      "name": "Lamine Yamal – Football Highlights",
       "year": 2027
     },
     {
-      "id": "117390-1",
-      "name": "Lego Bag",
+      "id": "5011142-1",
+      "name": "Nike Air Force 1 Low LV8 x LEGO® Collection – Pre-School",
       "year": 2026
     },
     {
-      "id": "32281447533-1",
-      "name": "Gray Star Wars Duvet Set - 3 Piece Twin",
+      "id": "5011143-1",
+      "name": "Nike Air Force 1 Low LV8 x LEGO® Collection – Grade School",
       "year": 2026
     },
     {
-      "id": "32281447540-1",
-      "name": "Gray Star Wars Duvet Set - 4 Piece Full",
+      "id": "5011148-1",
+      "name": "Nike x LEGO Collection Hoodie",
       "year": 2026
     },
     {
-      "id": "32281447557-1",
-      "name": "Gray Star Wars Duvet Set - 4 Piece Queen",
+      "id": "5011149-1",
+      "name": "Nike x LEGO Collection Big Kids’ Cargo Pants",
       "year": 2026
     },
     {
-      "id": "32281447564-1",
-      "name": "Blue Star Wars Duvet Set - 5 Piece Twin",
+      "id": "5011150-1",
+      "name": "Nike x LEGO Collection 365 T-Shirt – Yellow",
       "year": 2026
     },
     {
-      "id": "32281447571-1",
-      "name": "Blue Star Wars Duvet Set - 7 Piece Full",
+      "id": "5011151-1",
+      "name": "Nike x LEGO Collection Hoodie 365 – Gamma Blue",
       "year": 2026
     },
     {
-      "id": "32281447588-1",
-      "name": "Blue Star Wars Duvet Set - 7 Piece Queen",
+      "id": "5011152-1",
+      "name": "Nike x LEGO Collection Hoodie 365 – Copa",
       "year": 2026
     },
     {
-      "id": "32281447656-1",
-      "name": "Blue Kids Plush Throw Travel Blanket",
+      "id": "5011317-1",
+      "name": "LEGO Ideas Godzilla Poster",
       "year": 2026
     },
     {
-      "id": "32281447663-1",
-      "name": "Blue Kids Plush Throw Blanket",
+      "id": "HV9635905-1",
+      "name": "Nike x LEGO Collection Everyday Essentials Crew Socks",
       "year": 2026
     },
     {
-      "id": "32281447670-1",
-      "name": "Large Blue Kids Plush Throw Blanket",
+      "id": "II0286612-1",
+      "name": "Nike x LEGO Collection Big Kids' Sportswear T-Shirt - Rush Red",
       "year": 2026
     },
     {
-      "id": "32281447687-1",
-      "name": "White Kids Plush Throw Travel Blanket",
+      "id": "IO1960412-1",
+      "name": "Nike x LEGO Collection Big Kids' T-Shirt - University Blue",
       "year": 2026
     },
     {
-      "id": "32281447694-1",
-      "name": "White Kids Plush Throw Blanket",
+      "id": "IO1960612-1",
+      "name": "Nike x LEGO Collection Big Kids' T-Shirt - Rush Red",
       "year": 2026
     },
     {
-      "id": "32281447700-1",
-      "name": "Large White Kids Plush Throw Blanket",
+      "id": "IO2169077-1",
+      "name": "Nike x LEGO Collection Big Kids' Jersey T-Shirt",
       "year": 2026
     },
     {
-      "id": "32281447748-1",
-      "name": "Green Kids Plush Throw Travel Blanket",
+      "id": "IU2555001-1",
+      "name": "Nike S.T. Dynamite x LEGO Collection Basketball Shoes - Grade School",
       "year": 2026
     },
     {
-      "id": "32281447809-1",
-      "name": "Teal Duvet Set - 3 Piece Twin",
+      "id": "IU2556001-1",
+      "name": "Nike S.T. Dynamite x LEGO Collection Basketball Shoes - Pre-School",
       "year": 2026
     },
     {
-      "id": "32281447816-1",
-      "name": "Teal Duvet Set - 4 Piece Full",
+      "id": "IU7619425-1",
+      "name": "Nike x LEGO Collection Big Kids' Basketball Shorts",
       "year": 2026
     },
     {
-      "id": "32281447823-1",
-      "name": "Teal Duvet Set - 4 Piece Queen",
+      "id": "JA0378925-1",
+      "name": "Nike x LEGO Collection Basketball",
       "year": 2026
     },
     {
-      "id": "76469-1-s1",
-      "name": "Dobby’s Wicked Trainer",
-      "year": 2026
-    },
-    {
-      "id": "76469-1-s2",
-      "name": "Tom Riddle's Diary and Sock",
-      "year": 2026
-    },
-    {
-      "id": "76469-1-s3",
-      "name": "Skele-Gro Potion Bottle",
-      "year": 2026
-    },
-    {
-      "id": "76469-1-s5",
-      "name": "The Slytherin Locket",
-      "year": 2026
-    },
-    {
-      "id": "76469-1-s6",
-      "name": "Fork",
-      "year": 2026
-    },
-    {
-      "id": "DUVET-1",
-      "name": "White Duvet Set - 7 Piece Full",
-      "year": 2026
-    },
-    {
-      "id": "DUVET-2",
-      "name": "White Duvet Set - 7 Piece Queen",
-      "year": 2026
-    },
-    {
-      "id": "THROW-10",
-      "name": "Multi Kids Plush Throw Blanket",
-      "year": 2026
-    },
-    {
-      "id": "THROW-12",
-      "name": "Star Wars Multi Kids Plush Throw Travel Blanket",
-      "year": 2026
-    },
-    {
-      "id": "THROW-15",
-      "name": "Star Wars Multi Kids Plush Throw Blanket",
-      "year": 2026
-    },
-    {
-      "id": "THROW-16",
-      "name": "Large Star Wars Multi Kids Plush Throw Blanket",
-      "year": 2026
-    },
-    {
-      "id": "THROW-7",
-      "name": "Multi Kids Plush Throw Travel Blanket",
-      "year": 2026
-    },
-    {
-      "id": "THROW-8",
-      "name": "Multi Kids Bath Pool Beach Towel",
-      "year": 2026
-    },
-    {
-      "id": "THROW-9",
-      "name": "Large Multi Kids Plush Throw Blanket",
-      "year": 2026
-    },
-    {
-      "id": "TOWEL-4",
-      "name": "Blue Kids Bath Pool Beach Towel",
-      "year": 2026
-    },
-    {
-      "id": "TOWEL-5",
-      "name": "Orange Kids Bath Pool Beach Towel",
-      "year": 2026
-    },
-    {
-      "id": "TOWEL-6",
-      "name": "Blue Kids Bath Pool Beach Towel",
-      "year": 2026
-    },
-    {
-      "id": "4151850-1",
-      "name": "Bionicle Toa Nuva Reconstruct Trading Card Game 1 : Gali Nuva & Kopaka Nuva",
-      "year": 2002
-    },
-    {
-      "id": "4151851-1",
-      "name": "Bionicle Toa Nuva Reconstruct Trading Card Game 2 : Onua Nuva & Lewa Nuva",
-      "year": 2002
-    },
-    {
-      "id": "4151852-1",
-      "name": "Bionicle Toa Nuva Reconstruct Trading Card Game 3 : Pohatu Nuva & Tahu Nuva",
-      "year": 2002
+      "id": "5007810-1",
+      "name": "Elf Key Light",
+      "year": 2022
     }
   ]
 }
