@@ -25,7 +25,7 @@ export interface GwpPromo {
   note?: LocalizedString;
 }
 
-// Stand: 23.12.2026. Recherchiert via StoneWars, Promobricks, Steine-Kanal,
+// Stand: 25.12.2026. Recherchiert via StoneWars, Promobricks, Steine-Kanal,
 // Jay's Brick Blog, Toys N Bricks, Brick Fanatics, Hoth Bricks und lego.com.
 // Entfernt (ausgelaufen): Seeschlange 40912 und Flugzeug 5010053 (bis 12.07.),
 // Ditto 40887 und Akte X Scullys Labor 40896 (LEGO Shop 01.-10.08.),
@@ -77,8 +77,8 @@ export const GWPS: GwpPromo[] = [
     source: "StoneWars / Promobricks / Jay's Brick Blog",
     status: "confirmed",
     note: {
-      de: "168 Teile, letztes Set der Tierkreiszeichen-Reihe. Zunächst war ein Start im Dezember 2026 angekündigt; laut StoneWars (Update vom 23.12.2026) war das ein Fehler von LEGO, die Aktion läuft erst im Januar.",
-      en: "168 pieces, final set in the Chinese Zodiac series. A December 2026 start was announced at first; according to StoneWars (update of 23 Dec 2026) this was an error by LEGO and the promotion only runs in January.",
+      de: "168 Teile, letztes Set der Tierkreiszeichen-Reihe. Zunächst war ein Start im Dezember 2026 angekündigt; laut StoneWars (Update vom 23.12.2026) war das ein Fehler von LEGO, die Aktion läuft erst im Januar. Laut Jay's Brick Blog zählen nur Einkäufe aus City, NINJAGO, Creator 3-in-1, Speed Champions, Friends und Frühlingsfest; andere Quellen nennen diese Einschränkung bisher nicht.",
+      en: "168 pieces, final set in the Chinese Zodiac series. A December 2026 start was announced at first; according to StoneWars (update of 23 Dec 2026) this was an error by LEGO and the promotion only runs in January. According to Jay's Brick Blog, only purchases from City, NINJAGO, Creator 3-in-1, Speed Champions, Friends and Spring Festival count; other sources do not mention this restriction so far.",
     },
   },
   {
