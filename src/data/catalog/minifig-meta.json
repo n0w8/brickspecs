@@ -1,5 +1,142 @@
 {
-  "fetchedAt": "2026-12-25T11:52:31.794Z",
-  "totalFigs": 17435,
-  "newFigsLastRun": []
+  "fetchedAt": "2026-12-26T11:22:13.728Z",
+  "totalFigs": 17469,
+  "newFigsLastRun": [
+    {
+      "id": "fig-018375",
+      "name": "Diver"
+    },
+    {
+      "id": "fig-018376",
+      "name": "Soccer Referee"
+    },
+    {
+      "id": "fig-018377",
+      "name": "Horse Rider"
+    },
+    {
+      "id": "fig-018378",
+      "name": "Baseball Player"
+    },
+    {
+      "id": "fig-018379",
+      "name": "Basketball Player"
+    },
+    {
+      "id": "fig-018380",
+      "name": "Sumo Wrestler"
+    },
+    {
+      "id": "fig-018381",
+      "name": "Cyclist"
+    },
+    {
+      "id": "fig-018382",
+      "name": "Japan Anniversary Minifigure, Female"
+    },
+    {
+      "id": "fig-018383",
+      "name": "Japan Anniversary Minifigure, Male"
+    },
+    {
+      "id": "fig-018384",
+      "name": "Tan Tunic, White Legs, Goat Mask"
+    },
+    {
+      "id": "fig-018385",
+      "name": "Olive Green Tunic, Dark Blue Legs, Black Hair"
+    },
+    {
+      "id": "fig-018386",
+      "name": "Dark Red Jacket, Medium Nougat Legs, Black Hair"
+    },
+    {
+      "id": "fig-018387",
+      "name": "Kid, Dark Turquoise Jacket, Blue Medium Legs, Black Hair, Scarf"
+    },
+    {
+      "id": "fig-018388",
+      "name": "Kid, Olive Green Jacket, Dark Tan Medium Legs, Black Hair"
+    },
+    {
+      "id": "fig-018389",
+      "name": "Dark Red Sweater, Sand Blue Legs, Dark Brown Cap"
+    },
+    {
+      "id": "fig-018390",
+      "name": "Dark Red Sweater, Tan Legs, Light Bluish Grey Hair"
+    },
+    {
+      "id": "fig-018391",
+      "name": "Kid, Tan Sweater, Dark Blue Legs, Dark Brown Hair"
+    },
+    {
+      "id": "fig-018392",
+      "name": "Snowman, Top Hat, Scarf"
+    },
+    {
+      "id": "fig-018393",
+      "name": "Nova, Black Shirt, Dark Turquoise Shirt, Dark Turquoise Shorts"
+    },
+    {
+      "id": "fig-018394",
+      "name": "Aliya, Tan Shirt, Dark Pink Skirt"
+    },
+    {
+      "id": "fig-018395",
+      "name": "Autumn, Bright Light Orange Shirt, Sand Blue Shorts"
+    },
+    {
+      "id": "fig-018396",
+      "name": "Liann, White Shirt, Bright Light Blue Legs"
+    },
+    {
+      "id": "fig-018397",
+      "name": "Leo, White Shirt, Dark Blue Pants"
+    },
+    {
+      "id": "fig-018398",
+      "name": "Amara"
+    },
+    {
+      "id": "fig-018399",
+      "name": "Aliya, White Shirt, White Skirt"
+    },
+    {
+      "id": "fig-018400",
+      "name": "Paisley, Coral Shirt, Medium Azure Pants"
+    },
+    {
+      "id": "fig-018401",
+      "name": "Aliya, Blue Shirt, Dark Pink Skirt"
+    },
+    {
+      "id": "fig-018402",
+      "name": "Olly, White Shirt, Dark Purple Pants"
+    },
+    {
+      "id": "fig-018403",
+      "name": "Aliya, White Shirt, Blue Pants"
+    },
+    {
+      "id": "fig-018404",
+      "name": "Victoria, Dark Turquoise Dress, Chocolate Stain"
+    },
+    {
+      "id": "fig-018405",
+      "name": "Lucie"
+    },
+    {
+      "id": "fig-018406",
+      "name": "Aliya, White Shirt, Dark Pink Skirt, Sunglasses"
+    },
+    {
+      "id": "fig-018407",
+      "name": "Daisy"
+    },
+    {
+      "id": "fig-018408",
+      "name": "Liann, Dark Turquoise Jacket, Bright Light Blue Pants"
+    }
+  ]
 }

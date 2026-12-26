@@ -1,66 +1,31 @@
 {
-  "fetchedAt": "2026-12-25T11:52:30.647Z",
-  "totalSets": 29011,
+  "fetchedAt": "2026-12-26T11:22:13.158Z",
+  "totalSets": 29015,
   "totalThemes": 499,
   "newSetsLastRun": [
     {
-      "id": "42243-1",
-      "name": "Bulldozer",
-      "year": 2027
-    },
-    {
-      "id": "42243-2",
-      "name": "Forage Havester",
-      "year": 2027
-    },
-    {
-      "id": "42243-3",
-      "name": "Round Bale Lifter",
-      "year": 2027
-    },
-    {
-      "id": "42243-4",
-      "name": "Grapple Skidder",
-      "year": 2027
-    },
-    {
-      "id": "42243-5",
-      "name": "Tractor with Round Baler",
-      "year": 2027
-    },
-    {
-      "id": "42243-6",
-      "name": "Forest Havester",
-      "year": 2027
-    },
-    {
-      "id": "42243-7",
-      "name": "Forest Forwarder",
-      "year": 2027
-    },
-    {
-      "id": "42243-8",
-      "name": "Combine Havester",
-      "year": 2027
-    },
-    {
-      "id": "42243-9",
-      "name": "Mighty Machines Series 1 - Complete - All Sets",
-      "year": 2027
-    },
-    {
-      "id": "9781615957187-1",
-      "name": "Fantastic Tales of Dragons: Wawel Dragon",
-      "year": 2027
-    },
-    {
-      "id": "9781615957194-1",
-      "name": "Fantastic Tales of Dragons: Yinglong Dragon",
+      "id": "6664297-1",
+      "name": "Japan Anniversary Minifigure",
       "year": 2026
     },
     {
-      "id": "9781837252367-1",
-      "name": "North Pole Adventures",
+      "id": "6671007-1",
+      "name": "I [Heart] LEGO Store Praha Centrum Tile",
+      "year": 2026
+    },
+    {
+      "id": "6675833-1",
+      "name": "I [Heart] LEGO Store Fritz Farm Tile",
+      "year": 2026
+    },
+    {
+      "id": "6697005-1",
+      "name": "I [Heart] LEGO Store Osaka Lucua South Tile",
+      "year": 2026
+    },
+    {
+      "id": "TOWEL-7",
+      "name": "Multi Kids Bath Pool Beach Towel",
       "year": 2026
     }
   ]
