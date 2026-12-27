@@ -1,32 +1,17 @@
 {
-  "fetchedAt": "2026-12-26T11:22:13.158Z",
-  "totalSets": 29015,
+  "fetchedAt": "2026-12-27T11:30:16.017Z",
+  "totalSets": 29017,
   "totalThemes": 499,
   "newSetsLastRun": [
     {
-      "id": "6664297-1",
-      "name": "Japan Anniversary Minifigure",
-      "year": 2026
+      "id": "SHOPPINGBAG-2",
+      "name": "I [HEART] London Shopping Bag",
+      "year": 2025
     },
     {
-      "id": "6671007-1",
-      "name": "I [Heart] LEGO Store Praha Centrum Tile",
-      "year": 2026
-    },
-    {
-      "id": "6675833-1",
-      "name": "I [Heart] LEGO Store Fritz Farm Tile",
-      "year": 2026
-    },
-    {
-      "id": "6697005-1",
-      "name": "I [Heart] LEGO Store Osaka Lucua South Tile",
-      "year": 2026
-    },
-    {
-      "id": "TOWEL-7",
-      "name": "Multi Kids Bath Pool Beach Towel",
-      "year": 2026
+      "id": "ELVESTREEHOUSE-1",
+      "name": "Enchanted Treehouse",
+      "year": 2016
     }
   ]
 }
