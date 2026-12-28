@@ -1,17 +1,12 @@
 {
-  "fetchedAt": "2026-12-27T11:30:16.017Z",
-  "totalSets": 29017,
+  "fetchedAt": "2026-12-28T13:47:53.961Z",
+  "totalSets": 29018,
   "totalThemes": 499,
   "newSetsLastRun": [
     {
-      "id": "SHOPPINGBAG-2",
-      "name": "I [HEART] London Shopping Bag",
-      "year": 2025
-    },
-    {
-      "id": "ELVESTREEHOUSE-1",
-      "name": "Enchanted Treehouse",
-      "year": 2016
+      "id": "50029-1",
+      "name": "Ticket Booth",
+      "year": 2027
     }
   ]
 }

@@ -1,42 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T11:30:16.900Z",
+  "fetchedAt": "2026-12-28T13:47:54.710Z",
   "totalFigs": 17478,
-  "newFigsLastRun": [
-    {
-      "id": "fig-018409",
-      "name": "Liann, Dark Turquoise Jacket, Bright Light Blue Shorts, Butterfly"
-    },
-    {
-      "id": "fig-018410",
-      "name": "Nova, Dark Purple Hoodie, Sand Blue Pants"
-    },
-    {
-      "id": "fig-018411",
-      "name": "Irene, Black Shirt, Blue Pants, Blue/Black Hair"
-    },
-    {
-      "id": "fig-018412",
-      "name": "Aliya, Coral Shirt, Medium Azure Pants, Party Hat"
-    },
-    {
-      "id": "fig-018413",
-      "name": "Liann, Dark Turquoise Hoodie"
-    },
-    {
-      "id": "fig-018414",
-      "name": "Autumn, Bright Light Orange Hoodie"
-    },
-    {
-      "id": "fig-018415",
-      "name": "Lola"
-    },
-    {
-      "id": "fig-018416",
-      "name": "Ryan, Bright Light Orange Shirt, Dark Orange Pants, Headphones"
-    },
-    {
-      "id": "fig-018417",
-      "name": "Liann, Dark Turquoise Jacket, Bright Light Orange Pants"
-    }
-  ]
+  "newFigsLastRun": []
 }
