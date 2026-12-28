@@ -25,7 +25,7 @@ export interface GwpPromo {
   note?: LocalizedString;
 }
 
-// Stand: 25.12.2026. Recherchiert via StoneWars, Promobricks, Steine-Kanal,
+// Stand: 28.12.2026. Recherchiert via StoneWars, Promobricks, Steine-Kanal,
 // Jay's Brick Blog, Toys N Bricks, Brick Fanatics, Hoth Bricks und lego.com.
 // Entfernt (ausgelaufen): Seeschlange 40912 und Flugzeug 5010053 (bis 12.07.),
 // Ditto 40887 und Akte X Scullys Labor 40896 (LEGO Shop 01.-10.08.),
@@ -59,6 +59,52 @@ export const GWPS: GwpPromo[] = [
     },
   },
   {
+    id: "40776-hot-chocolate-stand",
+    setNumber: "40776",
+    name: {
+      de: "Kakaostand",
+      en: "Hot Chocolate Stand",
+    },
+    condition: {
+      de: "Ab 150 EUR Einkaufswert im LEGO Onlineshop (Aktionsseite nennt 170 EUR)",
+      en: "From 150 EUR spend at the LEGO online shop (promotion page states 170 EUR)",
+    },
+    shop: "LEGO Shop",
+    startDate: "2026-12-26",
+    endDate: "2026-12-31",
+    valueEUR: 24.99,
+    imageUrl: "https://images.brickset.com/sets/images/40776-1.jpg",
+    source: "StoneWars / Brick-Tracker / Collectors Junkies",
+    status: "confirmed",
+    note: {
+      de: "256 Teile mit 2 Minifiguren. Neuauflage des GWP von November 2025. Die Angaben zur Schwelle weichen ab: StoneWars und die Teilnahmebedingungen nennen 150 EUR, die Aktionsseite von LEGO 170 EUR; vor dem Kauf den Warenkorb prüfen. Der genaue Starttag ist nicht angegeben, die Aktion läuft seit kurz nach Weihnachten. Solange Vorrat reicht, ein Set pro Haushalt.",
+      en: "256 pieces with 2 minifigures. Return of the November 2025 GWP. Reports on the threshold differ: StoneWars and the terms and conditions state 150 EUR, the LEGO promotion page 170 EUR; check the cart before buying. The exact start day is not given, the promotion has been running since just after Christmas. While stocks last, one set per household.",
+    },
+  },
+  {
+    id: "50038-parakeets-on-floral-branch",
+    setNumber: "50038",
+    name: {
+      de: "Sittiche auf einem Blumenzweig",
+      en: "Parakeets on Floral Branch",
+    },
+    condition: {
+      de: "Ab 160 EUR Einkaufswert im LEGO Shop",
+      en: "From 160 EUR spend at the LEGO Shop",
+    },
+    shop: "LEGO Shop",
+    startDate: "2027-01-01",
+    endDate: null,
+    valueEUR: null,
+    imageUrl: "https://images.brickset.com/sets/images/50038-1.jpg",
+    source: "StoneWars / zusammengebaut / Jay's Brick Blog / Hoth Bricks",
+    status: "confirmed",
+    note: {
+      de: "409 Teile, keine Minifiguren. Gilt online und in den LEGO Stores, ohne Einschränkung auf bestimmte Themenwelten. Enddatum und Warenwert sind noch nicht bekannt. Solange Vorrat reicht.",
+      en: "409 pieces, no minifigures. Valid online and in LEGO Stores, with no restriction to specific themes. End date and value are not yet known. While stocks last.",
+    },
+  },
+  {
     id: "50028-year-of-the-goat",
     setNumber: "50028",
     name: {
@@ -82,25 +128,26 @@ export const GWPS: GwpPromo[] = [
     },
   },
   {
-    id: "11391-clock-tower-gwp",
-    setNumber: null,
+    id: "50029-ticket-booth",
+    setNumber: "50029",
     name: {
-      de: "Ticket-Pavillon zum Modular Uhrturm (Name unbekannt)",
-      en: "Ticket pavilion for the Clock Tower modular (name unknown)",
+      de: "Tickethäuschen",
+      en: "Ticket Booth",
     },
     condition: {
-      de: "Voraussichtlich zum Start des Modular Buildings Uhrturm (11391) im LEGO Shop; genaue Bedingung offen",
-      en: "Expected at the launch of the Clock Tower modular building (11391) at the LEGO Shop; exact condition open",
+      de: "Beim Kauf des Modular Buildings Uhrturm (11391) im LEGO Shop",
+      en: "With purchase of the Clock Tower modular building (11391) at the LEGO Shop",
     },
     shop: "LEGO Shop",
     startDate: "2027-01-01",
     endDate: null,
-    valueEUR: null,
-    source: "StoneWars / Hoth Bricks (Leak-Bild auf lego.com)",
-    status: "rumor",
+    valueEUR: 24.99,
+    imageUrl: "https://images.brickset.com/sets/images/50029-1.jpg",
+    source: "StoneWars / zusammengebaut / Jay's Brick Blog",
+    status: "confirmed",
     note: {
-      de: "Unbestätigt: Ein versehentlich auf lego.com veröffentlichtes Bild zeigt einen runden Ticket-Pavillon mit Fahrradständer und 2 Minifiguren. Hoth Bricks nennt die Setnummer 50029, eine zweite Quelle dafür fehlt. Teilezahl und Bedingung sind noch nicht bekannt, auch nicht, ob der Kauf von 11391 nötig ist; Start wohl mit dem Insiders-Vorverkauf von 11391 am 01.01.2027.",
-      en: "Unconfirmed: an image published by mistake on lego.com shows a round ticket pavilion with a bike rack and 2 minifigures. Hoth Bricks gives the set number as 50029, but a second source is missing. Piece count and condition are not yet known, nor whether a purchase of 11391 is required; likely starting with the Insiders pre-sale of 11391 on 1 Jan 2027.",
+      de: "237 Teile mit 2 Minifiguren. Nur zum Uhrturm (11391) erhältlich, laut zusammengebaut online und in den LEGO Stores. Ein Enddatum ist nicht bekannt. Solange Vorrat reicht.",
+      en: "237 pieces with 2 minifigures. Only available with the Clock Tower (11391), according to zusammengebaut online and in LEGO Stores. No end date is known. While stocks last.",
     },
   },
 ];
