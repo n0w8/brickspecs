@@ -25,39 +25,16 @@ export interface GwpPromo {
   note?: LocalizedString;
 }
 
-// Stand: 28.12.2026. Recherchiert via StoneWars, Promobricks, Steine-Kanal,
+// Stand: 30.12.2026.Recherchiert via StoneWars, Promobricks, Steine-Kanal,
 // Jay's Brick Blog, Toys N Bricks, Brick Fanatics, Hoth Bricks und lego.com.
 // Entfernt (ausgelaufen): Seeschlange 40912 und Flugzeug 5010053 (bis 12.07.),
 // Ditto 40887 und Akte X Scullys Labor 40896 (LEGO Shop 01.-10.08.),
 // Type-15 Shuttlepod 40768 (bis 31.08.), Lebkuchen-Weihnachtslaterne 40904
-// (09.-16.12.). Mini-Weihnachtssterne 40903 lief nur vom 02.-08.12.2026 und
+// (09.-16.12.), Winterpavillon 40778 (bis 24.12.). Mini-Weihnachtssterne 40903 lief nur vom 02.-08.12.2026 und
 // ist daher nicht gelistet. Prosperity Lion 40976 ist laut Jay's Brick Blog
 // kein GWP, sondern ein Kaufset. Jahr der Ziege 50028: Viele Quellen nennen
 // noch den 23. oder 26.12.2026, StoneWars hat das am 23.12. korrigiert.
 export const GWPS: GwpPromo[] = [
-  {
-    id: "40778-winter-gazebo",
-    setNumber: "40778",
-    name: {
-      de: "Winterpavillon",
-      en: "Winter Gazebo",
-    },
-    condition: {
-      de: "Ab 150 EUR Einkaufswert im LEGO Onlineshop",
-      en: "From 150 EUR spend at the LEGO online shop",
-    },
-    shop: "LEGO Shop",
-    startDate: "2026-12-17",
-    endDate: "2026-12-24",
-    valueEUR: 22.99,
-    imageUrl: "https://images.brickset.com/sets/images/40778-1.jpg",
-    source: "lego.com / StoneWars / Steine-Kanal",
-    status: "confirmed",
-    note: {
-      de: "245 Teile mit 3 Minifiguren. Neuauflage des GWP von Dezember 2025. Solange Vorrat reicht, ein Set pro Haushalt.",
-      en: "245 pieces with 3 minifigures. Return of the December 2025 GWP. While stocks last, one set per household.",
-    },
-  },
   {
     id: "40776-hot-chocolate-stand",
     setNumber: "40776",
