@@ -1,12 +1,22 @@
 {
-  "fetchedAt": "2026-12-29T13:12:43.611Z",
-  "totalSets": 29019,
+  "fetchedAt": "2026-12-30T12:25:50.189Z",
+  "totalSets": 29022,
   "totalThemes": 499,
   "newSetsLastRun": [
     {
-      "id": "50038-1",
-      "name": "Parakeets on Floral Branch",
+      "id": "66839-1",
+      "name": "F1 Collector's Pack",
       "year": 2027
+    },
+    {
+      "id": "L0002244-1",
+      "name": "Mandalorian Super Commando",
+      "year": 2026
+    },
+    {
+      "id": "5092-1",
+      "name": "Sleeping Bags",
+      "year": 1994
     }
   ]
 }
