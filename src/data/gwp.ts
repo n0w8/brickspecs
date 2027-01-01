@@ -25,7 +25,7 @@ export interface GwpPromo {
   note?: LocalizedString;
 }
 
-// Stand: 30.12.2026.Recherchiert via StoneWars, Promobricks, Steine-Kanal,
+// Stand: 01.01.2027. Recherchiert via StoneWars, Promobricks, Steine-Kanal,
 // Jay's Brick Blog, Toys N Bricks, Brick Fanatics, Hoth Bricks und lego.com.
 // Entfernt (ausgelaufen): Seeschlange 40912 und Flugzeug 5010053 (bis 12.07.),
 // Ditto 40887 und Akte X Scullys Labor 40896 (LEGO Shop 01.-10.08.),
@@ -34,6 +34,9 @@ export interface GwpPromo {
 // ist daher nicht gelistet. Prosperity Lion 40976 ist laut Jay's Brick Blog
 // kein GWP, sondern ein Kaufset. Jahr der Ziege 50028: Viele Quellen nennen
 // noch den 23. oder 26.12.2026, StoneWars hat das am 23.12. korrigiert.
+// Sittiche auf einem Blumenzweig 50038 (geplant ab 01.01.2027, ab 160 EUR):
+// von LEGO kurzfristig verschoben, neuer Termin offen (StoneWars, Jay's Brick
+// Blog). Wieder aufnehmen, sobald ein Startdatum bekannt ist.
 export const GWPS: GwpPromo[] = [
   {
     id: "40776-hot-chocolate-stand",
@@ -56,29 +59,6 @@ export const GWPS: GwpPromo[] = [
     note: {
       de: "256 Teile mit 2 Minifiguren. Neuauflage des GWP von November 2025. Einige Berichte nennen noch 170 EUR als Schwelle; laut Aktionsseite und Teilnahmebedingungen von LEGO (Stand 28.12.2026) gelten 150 EUR. Solange Vorrat reicht, ein Set pro Haushalt.",
       en: "256 pieces with 2 minifigures. Return of the November 2025 GWP. Some reports still state a 170 EUR threshold; according to LEGO's promotion page and terms and conditions (as of 28 Dec 2026), 150 EUR applies. While stocks last, one set per household.",
-    },
-  },
-  {
-    id: "50038-parakeets-on-floral-branch",
-    setNumber: "50038",
-    name: {
-      de: "Sittiche auf einem Blumenzweig",
-      en: "Parakeets on Floral Branch",
-    },
-    condition: {
-      de: "Ab 160 EUR Einkaufswert im LEGO Shop",
-      en: "From 160 EUR spend at the LEGO Shop",
-    },
-    shop: "LEGO Shop",
-    startDate: "2027-01-01",
-    endDate: null,
-    valueEUR: null,
-    imageUrl: "https://images.brickset.com/sets/images/50038-1.jpg",
-    source: "StoneWars / zusammengebaut / Jay's Brick Blog / Hoth Bricks",
-    status: "confirmed",
-    note: {
-      de: "409 Teile, keine Minifiguren. Gilt online und in den LEGO Stores, ohne Einschränkung auf bestimmte Themenwelten. Enddatum und Warenwert sind noch nicht bekannt. Solange Vorrat reicht.",
-      en: "409 pieces, no minifigures. Valid online and in LEGO Stores, with no restriction to specific themes. End date and value are not yet known. While stocks last.",
     },
   },
   {
@@ -112,19 +92,19 @@ export const GWPS: GwpPromo[] = [
       en: "Ticket Booth",
     },
     condition: {
-      de: "Beim Kauf des Modular Buildings Uhrturm (11391) im LEGO Shop",
-      en: "With purchase of the Clock Tower modular building (11391) at the LEGO Shop",
+      de: "Ab 200 EUR Einkaufswert im LEGO Shop",
+      en: "From 200 EUR spend at the LEGO Shop",
     },
     shop: "LEGO Shop",
     startDate: "2027-01-01",
-    endDate: null,
+    endDate: "2027-01-10",
     valueEUR: 24.99,
     imageUrl: "https://images.brickset.com/sets/images/50029-1.jpg",
-    source: "StoneWars / zusammengebaut / Jay's Brick Blog",
+    source: "lego.com / StoneWars / Jay's Brick Blog",
     status: "confirmed",
     note: {
-      de: "237 Teile mit 2 Minifiguren. Nur zum Uhrturm (11391) erhältlich, laut zusammengebaut online und in den LEGO Stores. Ein Enddatum ist nicht bekannt. Solange Vorrat reicht.",
-      en: "237 pieces with 2 minifigures. Only available with the Clock Tower (11391), according to zusammengebaut online and in LEGO Stores. No end date is known. While stocks last.",
+      de: "237 Teile mit 2 Minifiguren. Zunächst nur zum Uhrturm (11391) angekündigt, gilt nun für alle Einkäufe ab 200 EUR. Ausgenommen sind laut StoneWars das Star Wars Filmplakat Eine neue Hoffnung (75467) und der Technic Ferrari F80 (42248). Solange Vorrat reicht, ein Set pro Haushalt.",
+      en: "237 pieces with 2 minifigures. First announced only with the Clock Tower (11391), it now applies to all purchases from 200 EUR. According to StoneWars, the Star Wars A New Hope Movie Poster (75467) and the Technic Ferrari F80 (42248) are excluded. While stocks last, one set per household.",
     },
   },
 ];
