@@ -1,5 +1,14 @@
 {
-  "fetchedAt": "2026-12-31T12:48:07.479Z",
-  "totalFigs": 17479,
-  "newFigsLastRun": []
+  "fetchedAt": "2027-01-01T13:18:11.486Z",
+  "totalFigs": 17481,
+  "newFigsLastRun": [
+    {
+      "id": "fig-018419",
+      "name": "Balloon Pilot"
+    },
+    {
+      "id": "fig-018420",
+      "name": "LEGO Masters Minifigure"
+    }
+  ]
 }
