@@ -1,62 +1,6 @@
 {
-  "fetchedAt": "2027-01-01T13:18:10.322Z",
+  "fetchedAt": "2027-01-02T11:50:39.457Z",
   "totalSets": 29034,
   "totalThemes": 499,
-  "newSetsLastRun": [
-    {
-      "id": "16502-1",
-      "name": "Torch Light",
-      "year": 2027
-    },
-    {
-      "id": "L0002268-1",
-      "name": "Kitten and Sewing Kit",
-      "year": 2027
-    },
-    {
-      "id": "L0002296-1",
-      "name": "Snowmobile",
-      "year": 2027
-    },
-    {
-      "id": "16437-1",
-      "name": "Blue Astronaut Minifigure Light",
-      "year": 2026
-    },
-    {
-      "id": "16438-1",
-      "name": "Minifigure Light",
-      "year": 2026
-    },
-    {
-      "id": "16817-1",
-      "name": "Alien Book Light",
-      "year": 2026
-    },
-    {
-      "id": "KLADNO2020-1",
-      "name": "Kladno Christmas Puzzle Promotional 2020 - 20 Let V Kladně",
-      "year": 2020
-    },
-    {
-      "id": "5094-1",
-      "name": "Window and Shower Curtain",
-      "year": 1994
-    },
-    {
-      "id": "5093-1",
-      "name": "Battery Train with Polarity Switch",
-      "year": 1993
-    },
-    {
-      "id": "5095-1",
-      "name": "Fence",
-      "year": 1989
-    },
-    {
-      "id": "5096-1",
-      "name": "Brick 2 x 2, Millwing",
-      "year": 1989
-    }
-  ]
+  "newSetsLastRun": []
 }

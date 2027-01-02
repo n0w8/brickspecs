@@ -1,14 +1,46 @@
 {
-  "fetchedAt": "2027-01-01T13:18:11.486Z",
-  "totalFigs": 17481,
+  "fetchedAt": "2027-01-02T11:50:40.336Z",
+  "totalFigs": 17491,
   "newFigsLastRun": [
     {
-      "id": "fig-018419",
-      "name": "Balloon Pilot"
+      "id": "fig-018421",
+      "name": "Baby, Racer, Reddish Orange Body, White Helmet"
     },
     {
-      "id": "fig-018420",
-      "name": "LEGO Masters Minifigure"
+      "id": "fig-018422",
+      "name": "Nate"
+    },
+    {
+      "id": "fig-018423",
+      "name": "Oni Imperator"
+    },
+    {
+      "id": "fig-018424",
+      "name": "Oni Imperator"
+    },
+    {
+      "id": "fig-018425",
+      "name": "Tre"
+    },
+    {
+      "id": "fig-018426",
+      "name": "Duncan"
+    },
+    {
+      "id": "fig-018427",
+      "name": "Roland"
+    },
+    {
+      "id": "fig-018428",
+      "name": "Gigi"
+    },
+    {
+      "id": "fig-018430",
+      "name": "Master Zane"
+    },
+    {
+      "id": "fig-018431",
+      "name": " Madge"
     }
   ]
 }
